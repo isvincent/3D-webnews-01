@@ -1,11 +1,11 @@
 {
  "source": "https://www.ymhs.tyc.edu.tw/",
  "board": "消息公佈欄",
- "generated": "2026-12-19T23:48:19+08:00",
+ "generated": "2026-12-20T00:22:42+08:00",
  "days": 30,
- "from": "2026-11-19",
- "to": "2026-12-19",
- "count": 332,
+ "from": "2026-11-20",
+ "to": "2026-12-20",
+ "count": 312,
  "items": [
   {
    "id": 32881,
@@ -15,7 +15,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "轉知運動部辦理兒童及少年運動教學安全保障線上課程",
-   "clicks": 1,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32881"
   },
@@ -39,7 +39,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "正修科技大學-116學年度日間部四技「運動績優學生單獨招生」資訊",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32879"
   },
@@ -51,7 +51,7 @@
    "unit": "171",
    "unitName": "健康中心",
    "title": "衛福部疾管署「性傳染病伴侶匿名第三方告知平台」服務資訊",
-   "clicks": 9,
+   "clicks": 16,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32878"
   },
@@ -63,7 +63,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "開南大學-116學年度重點運動項目績優學生考試入學招生資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32877"
   },
@@ -75,7 +75,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立臺北大學115學年度第2學期碩士學分班（「犯罪學碩士學分班」及「公共事務暨管理碩士學分班」）招生資訊一案",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32876"
   },
@@ -159,7 +159,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "115-1高三普通科(含體育班)期末考 考程表及命題範圍",
-   "clicks": 121,
+   "clicks": 125,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32869"
   },
@@ -171,7 +171,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知台灣發明商品促進協會「2027日本大阪設計創意暨發明展」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32868"
   },
@@ -195,7 +195,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "「115學年度數位學習種子學校辦理教師認證培訓暨AI素養課程研習計畫」辦理「AI素養基礎研習（蘆竹區場次）」",
-   "clicks": 3,
+   "clicks": 8,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32866"
   },
@@ -207,7 +207,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "實踐大學與國立臺南藝術大學辦理「雙眼視差」CDIO成果發表暨校際交流展",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32865"
   },
@@ -219,7 +219,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "有關本市115年「中小數位學習實施計畫」數位內容與教學軟體－HiTeach智慧教學系統授權配發及開通一案",
-   "clicks": 121,
+   "clicks": 124,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32864"
   },
@@ -231,7 +231,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "桃園市青年體驗學習園區",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32863"
   },
@@ -243,7 +243,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "「高級中等學校本土語文教師增能研習實施計畫─第19梯次增能研習（閩東語文）」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32861"
   },
@@ -255,7 +255,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "教育部116年度「中小學教師教學創新行動計畫」",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32860"
   },
@@ -267,7 +267,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "「115-1打造校園的時光機：校園知識×轉譯×實境解謎教學實作工作坊(不分科)」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32859"
   },
@@ -279,7 +279,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "國立成功大學辦理「第五屆成大漢學研習營」活動",
-   "clicks": 12,
+   "clicks": 15,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32856"
   },
@@ -327,7 +327,7 @@
    "unit": "210",
    "unitName": "學生專車專區",
    "title": "※115學年度第2學期預估專車路線票價公告※",
-   "clicks": 392,
+   "clicks": 395,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32848"
   },
@@ -351,7 +351,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知台灣發明商品促進協會「2027俄羅斯莫斯科阿基米德國際發明展」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32850"
   },
@@ -363,7 +363,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立彰化師範大學「116學年度碩士在職專班」招生資訊一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32849"
   },
@@ -375,7 +375,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "正修科技大學-116學年度日間部四技二專特殊選才入學聯合招生資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32847"
   },
@@ -387,7 +387,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知客家委員會辦理「116年度客語能力各級認證」資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32846"
   },
@@ -399,7 +399,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "財團法人台灣世界展望會「2027 Global 6K For Water 公益路跑」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32845"
   },
@@ -411,7 +411,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "運動部修正「運動防護員資格檢定辦法」部分條文",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32844"
   },
@@ -423,7 +423,7 @@
    "unit": "161",
    "unitName": "輔導室",
    "title": "走進理想科系：學長姐經驗導航｜心輔場 線上講座",
-   "clicks": 48,
+   "clicks": 51,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32843"
   },
@@ -435,7 +435,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告行政院調增115年度軍公教員工專業加給及主管職務加給，溯自115年7月1日生效一案",
-   "clicks": 23,
+   "clicks": 26,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32842"
   },
@@ -447,7 +447,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "116年桃園之光表揚大會(報名截止日12/21 、繳件截止日延至12/24)",
-   "clicks": 96,
+   "clicks": 100,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32841"
   },
@@ -459,7 +459,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "中華大學「中華茶花祭暨第七屆馥活茶花智慧創生計畫成果展」資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32840"
   },
@@ -471,7 +471,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "轉型正義教育多元推動專案辦公室辦理「轉型正義教育國際論壇在臺灣」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32839"
   },
@@ -495,7 +495,7 @@
    "unit": "143",
    "unitName": "教務處",
    "title": "12月24日星期四晚上夜讀暫停實施。(適逢連假)",
-   "clicks": 67,
+   "clicks": 70,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32837"
   },
@@ -507,7 +507,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "逢甲大學辦理「2027書印見淨．刀筆聞法—逢甲大學篆刻研習營」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32836"
   },
@@ -519,7 +519,7 @@
    "unit": "201",
    "unitName": "註冊組",
    "title": "轉知內政部移民署辦理「115學年度新住民及子女培力與獎助（勵）學金計畫」",
-   "clicks": 14,
+   "clicks": 17,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32835"
   },
@@ -531,7 +531,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知國立清華大學辦理「統計探索之旅~從數字到世界：一場統計探索對話」座談會活動",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32834"
   },
@@ -543,7 +543,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知桃園市政府教育局請本校加強實驗（習）場所電氣設備及新型態能源研究（含鋰電池等）之用電安全管理與火災防範措施",
-   "clicks": 18,
+   "clicks": 21,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32833"
   },
@@ -555,7 +555,7 @@
    "unit": "161",
    "unitName": "輔導室",
    "title": "銘傳大學金融科技學院「2027 金融科技成長營」",
-   "clicks": 14,
+   "clicks": 17,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32832"
   },
@@ -567,7 +567,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知國立彰化師範大學進修學院推廣教育課程「Gemini AI應用：一學就會的AI工作流與實戰」、「AI超效率實戰班：Gemini×Notebook攻略秘笈」、「【AI 賦能．跨域應用】學術研究與論文寫作：從文獻回顧到論文潤飾」及「財務報表分析實務研習班」課程訊息",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32831"
   },
@@ -579,7 +579,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知國家華語測驗推動工作委員會辦理「華語文能力測驗」116年1月正式考試",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32830"
   },
@@ -591,7 +591,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "長庚醫療財團法人林口長庚紀念醫院2027年寒假高中職以上志願服務體驗活動",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32829"
   },
@@ -603,7 +603,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "「116年青年壯遊臺灣─尋找感動地圖實踐計畫」（以下簡稱感動地圖計畫），自即日起至116年3月31日受理報名申請",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32828"
   },
@@ -615,7 +615,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "「賦予手臂「慧眼」！AI視覺與機械手臂之實戰應用」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32827"
   },
@@ -627,7 +627,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺北教育大學舉辦「115年第1學期美感通識課程與美感體驗課程推廣教師研習工作坊」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32826"
   },
@@ -639,7 +639,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立政治大學教育部實驗教育推動中心將舉辦2027年實驗教育冬季師資培訓課程「耶拿教育基礎教室：如何掌握學習節奏，陪伴孩子快樂成長」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32825"
   },
@@ -651,7 +651,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立政治大學教育部實驗教育推動中心將舉辦「2027年冬季實驗教育新手村」培訓課程",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32824"
   },
@@ -663,7 +663,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "教育部辦理「116學年度教育部補助師資培育之大學領域教 材教法教學實踐研究計畫」第2類計畫─「領域教材教法研 究學術論文獎勵」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32823"
   },
@@ -675,7 +675,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "新北市115學年度寒假閩南語文（臺灣台語）教學支援老師教學能力認證研習簡章",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32822"
   },
@@ -699,7 +699,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "元智大學辦理2027《未來金融戰略家》高中生線上寒假工作坊",
-   "clicks": 7,
+   "clicks": 10,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32820"
   },
@@ -711,7 +711,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "國立陽明交通大學-116學年度申請入學「屯蒙組」招生資訊",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32819"
   },
@@ -735,7 +735,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告桃園市政府所屬機關同仁及其眷屬之台灣大哥大電信優惠專案訊息",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32817"
   },
@@ -747,7 +747,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "116學年度四技二專「聯合登記分發」招生簡章公告",
-   "clicks": 35,
+   "clicks": 38,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32816"
   },
@@ -759,7 +759,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "115學年度中等以下學校圍棋運動錦標賽",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32815"
   },
@@ -771,7 +771,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "國立體育大學-116學年度學士班(含新住民)陸上、球類、技擊運動技術學系單獨招生資訊",
-   "clicks": 245,
+   "clicks": 248,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32814"
   },
@@ -783,7 +783,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "116學年度四技二專統測選考選採新制-多媒體宣導短片(Youtube)",
-   "clicks": 19,
+   "clicks": 22,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32813"
   },
@@ -795,7 +795,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺南第一高級中學辦理「2027高中生面對永續發展目標SDGs探究與實作學習成果國際研討會」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32812"
   },
@@ -807,7 +807,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "致理科技大學與宏碁電腦共同辦理「AI Cube 校園實戰營」教師研習活動",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32811"
   },
@@ -819,7 +819,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "崇右影藝科技大學辦理《緣來是你，原來是我們》原資中心成果展暨文化週",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32810"
   },
@@ -831,7 +831,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知桃園市政府教育局轉知臺東縣政府函請本市推薦「第67屆公私立國民中小學科學展覽會」評審委員名單一案",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32809"
   },
@@ -843,7 +843,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知桃園市政府教育局課程發展與精緻教學中心辦理115學年度第四屆「自然及社會領域探究與實作」校際成果嘉年華",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32808"
   },
@@ -855,7 +855,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知台灣發明商品促進協會辦公地址變更",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32807"
   },
@@ -867,7 +867,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知教育部國民及學前教育署辦理「116年度高級中等學校原住民族學生科學人才培訓計畫」寒假培訓說明會",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32806"
   },
@@ -879,7 +879,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知靜宜大學資訊學院擬舉辦「第七屆日台高校程式工作坊及競賽」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32805"
   },
@@ -891,7 +891,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "2027全國第70屆和家盃排球錦標賽",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32804"
   },
@@ -903,7 +903,7 @@
    "unit": "159",
    "unitName": "衛生組",
    "title": "國教署「115-116學年度高級中等以下學校學生視力保健計畫之115學年度北區視力保健觀摩活動實施計畫」1份，請對視力保健議題有興趣之學校人員踴躍參加。",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32803"
   },
@@ -915,7 +915,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "116年15歲組青少年桌球排名賽",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32802"
   },
@@ -927,7 +927,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "116年17歲組青少年桌球排名賽",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32801"
   },
@@ -951,7 +951,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "東海大學舉辦「2027東海大學化材系寒假營隊－煉晶成材」活動",
-   "clicks": 9,
+   "clicks": 12,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32799"
   },
@@ -963,7 +963,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知教育部委辦國立臺灣師範大學「2026年美感教育教師國際參訪計畫」之經驗交流分享會實施計畫1份。",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32797"
   },
@@ -975,7 +975,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知國立彰化師範大學辦理之「116年 SDGs 飛英任務 - 飛英高手風雲榜」 活動辦法",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32796"
   },
@@ -987,7 +987,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知財團法人語言訓練測驗中心檢送「外語能力測驗（FLPT）」116年度海報、宣傳單及成績參照表",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32795"
   },
@@ -999,7 +999,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知健行學校財團法人健行科技大學董事會遴聘林岳輝教授為第十五任校長，並奉教育部115年11月30日臺教技(二)字第1150117657號函核定，自115年12月8日接篆視事一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32794"
   },
@@ -1011,7 +1011,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立清華大學教育與學習科技學系辦理「115學年度第2學期教育學推廣教育碩士學分班」（同歩線上教學）招生資訊一案",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32793"
   },
@@ -1023,7 +1023,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知有關教育部國民及學前教育署115學年度第2學期徵聘商借教師辦理技職教育或雙語教育相關業務資訊一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32792"
   },
@@ -1035,7 +1035,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知中原大學116學年度企業管理學系碩士在職專班招生資訊一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32791"
   },
@@ -1047,7 +1047,7 @@
    "unit": "152",
    "unitName": "資訊媒體組",
    "title": "轉知國立臺南高級海事水產職業學校辦理「AI 協作型機械手臂趨勢與產業應用」教師增能研習資訊。",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32790"
   },
@@ -1059,7 +1059,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "國立東華大學-原住民民族學院辦理116學年度學士班聯合招生資訊",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32789"
   },
@@ -1071,7 +1071,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "116學年度學士原住民專班招生資訊(國立高雄師範大學、國立彰化師範大學、國立暨南國際大學、國立體育大學、嶺東科技大學)",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32788"
   },
@@ -1107,7 +1107,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國家住宅及都市更新中心115年第四季中央社會住宅招租資訊及相關宣傳海報一案",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32785"
   },
@@ -1119,7 +1119,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知教育部辦理116年度「外交小尖兵—世界領航營」實施計畫、輔導教師遴選實施計畫及本活動線上說明會相關資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32784"
   },
@@ -1131,7 +1131,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告「教育人員留職停薪辦法」部分條文，業經教育部於中華民國115年11月20日以臺教人(三)字第1154203446A號令修正發布一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32783"
   },
@@ -1143,7 +1143,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知116學年度公立高級中等學校教師介聘作業日程相關資訊一案",
-   "clicks": 88,
+   "clicks": 91,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32782"
   },
@@ -1155,7 +1155,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知：有關教育部辦理「AI人才方舟計畫」成效評估問卷填寫事宜",
-   "clicks": 32,
+   "clicks": 35,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32781"
   },
@@ -1167,7 +1167,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "高屏區技術教學中心辦理「AI輔助設計與製造技術實作應用」工作坊(線上課程)歡迎踴躍參加",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32780"
   },
@@ -1179,7 +1179,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺南第一高級中學辦理之「NPDL初階教師增能課程轉化工作坊」活動資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32779"
   },
@@ -1203,7 +1203,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "國立成功大學辦理「2027成大MATHINK數創實境營」活動",
-   "clicks": 13,
+   "clicks": 16,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32777"
   },
@@ -1215,7 +1215,7 @@
    "unit": "201",
    "unitName": "註冊組",
    "title": "115學年度第2學期【特殊身分各類學雜費減免及就學費用補助】申請",
-   "clicks": 60,
+   "clicks": 63,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32776"
   },
@@ -1227,7 +1227,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "活動宣導",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32774"
   },
@@ -1239,7 +1239,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "本校管樂社參加桃園市學生音樂比賽管樂合奏高中職組南區B組榮獲優等",
-   "clicks": 104,
+   "clicks": 107,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32773"
   },
@@ -1251,7 +1251,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "教育部青年發展署 「116年青年壯遊點計畫」（以下簡稱本計畫），徵求實驗青年壯遊點轉知相關非營利組織、大專校院及地方青年團隊踴躍提案",
-   "clicks": 11,
+   "clicks": 14,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32769"
   },
@@ -1263,7 +1263,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "朝陽科技大學辦理「 2027寒假研習營－微光探險隊」學生招募訊息",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32768"
   },
@@ -1275,7 +1275,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "公共電視、臺灣電視公司及國家影視聽中心出品之紀錄片電影《世紀初戀楊麗花》",
-   "clicks": 8,
+   "clicks": 11,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32767"
   },
@@ -1287,7 +1287,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "馬偕學校財團法人馬偕醫學大學辦理「馬偕未來醫學實驗室－生醫跨界國際健康營」",
-   "clicks": 9,
+   "clicks": 12,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32766"
   },
@@ -1299,7 +1299,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "教育部國民及學前教育署「115－116年海洋教育創新教學優質團隊選拔實施計畫」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32765"
   },
@@ -1311,7 +1311,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "修正「桃園市高級中等以下學校及教保服務機構教師本土語言能力認證獎勵要點」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32764"
   },
@@ -1323,7 +1323,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺北教育大學辦理「中小學教師教學創新行動計畫撰寫研習入門篇－申請範例解析」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32763"
   },
@@ -1335,7 +1335,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "亞東科技大學辦理「巴歌浪」原住民文化週",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32762"
   },
@@ -1347,7 +1347,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺北藝術大學辦理「2027寒假藝術推廣教育工作坊」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32761"
   },
@@ -1359,7 +1359,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺北科技大學辦理「用AI解放您的程式 用AI創造您的未來 OpenVINO Edge AI Agent 實作研討會」教師研習營",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32760"
   },
@@ -1371,7 +1371,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "社團法人台灣少年權益與福利促進聯盟辦理「數位隱私青少年教案工作坊」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32759"
   },
@@ -1383,7 +1383,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺中教育大學更正116年1月28日「原住民族教育師資修習原住民族文化及多元文化教育」實體研習課程地點為「花蓮縣玉里高中」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32758"
   },
@@ -1395,7 +1395,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "教育部「113-115年臺灣台語卡通、動畫字幕製作及配 音工作計畫」115年成果",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32757"
   },
@@ -1407,7 +1407,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺中教育大學智慧教育中心辦理「116年iPad課堂設計及實務應用證書課程（第一期）」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32756"
   },
@@ -1419,7 +1419,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "桃園市政府教育局辦理「115學年度市立高中及國中原住民族語認證測驗精進班」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32755"
   },
@@ -1431,7 +1431,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "中信金融管理學院-116學年度大學部「繁星推薦」及「申請入學」招生資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32754"
   },
@@ -1443,7 +1443,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "115學年高三職科第2次統測模擬考考程表及測驗範圍",
-   "clicks": 74,
+   "clicks": 77,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32753"
   },
@@ -1455,7 +1455,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知國立自然科學博物館「2027高中生生命科學研習營」活動",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32752"
   },
@@ -1467,7 +1467,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知教育部國民及學前教育署辦理「116年度高級中等學校原住民族學生科學人才培訓計畫」之生物、化學、地球科學科寒假培訓活動",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32751"
   },
@@ -1479,7 +1479,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知國立中央大學辦理「蓋婭科普講座系列（GAIA STEM Lecture Series）」第66場線上講座活動資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32750"
   },
@@ -1491,7 +1491,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "116年全國北區A游泳錦標賽(1)",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32749"
   },
@@ -1503,7 +1503,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "函轉運動部「運動禁藥管制辦法」第3條，並經該部中華民國115年12月1日運競(三)字第1150303294A號令修正發布",
-   "clicks": 0,
+   "clicks": 3,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32748"
   },
@@ -1515,7 +1515,7 @@
    "unit": "152",
    "unitName": "資訊媒體組",
    "title": "轉知國立臺南第二高級中學新興科技教育聯盟計畫辦理「通訊網路科技與物聯網的應用」系列專題講座資訊。",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32747"
   },
@@ -1527,7 +1527,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "116學年度高中英語聽力測驗第二次考試12/12(六)-考場資訊",
-   "clicks": 246,
+   "clicks": 249,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32746"
   },
@@ -1539,7 +1539,7 @@
    "unit": "161",
    "unitName": "輔導室",
    "title": "115-1 甄選入學講座校內講師場報名開跑",
-   "clicks": 75,
+   "clicks": 78,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32745"
   },
@@ -1551,7 +1551,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "臺中市私立明道高級中學舉辦「第33屆全國高中生文藝營—《山林給青春的一封信》」活動",
-   "clicks": 16,
+   "clicks": 19,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32744"
   },
@@ -1563,7 +1563,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "2027年「慈青寒假志工體驗營」",
-   "clicks": 7,
+   "clicks": 10,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32743"
   },
@@ -1575,7 +1575,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "「教育部國民及學前教育署第9屆青少年諮詢會青少年代表遴選簡章」",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32742"
   },
@@ -1587,7 +1587,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "中原大學115-1學期服務學習課程成果發表會",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32741"
   },
@@ -1599,7 +1599,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知元智大學管理學院管理碩士在職專班(EMBA)116學年度招生訊息一案",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32740"
   },
@@ -1611,7 +1611,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "【招生消息】有關116學年度四技二專特殊選才入學招生報名作業",
-   "clicks": 142,
+   "clicks": 145,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32739"
   },
@@ -1623,7 +1623,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告公務人員保障暨培訓委員會關於「職場霸凌防治措施準則第10條執行疑義及後續救濟」釋示案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32738"
   },
@@ -1659,7 +1659,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "「運動防護員資格檢定辦法」部分條文及第9條附件2，業經本部於中華民國115年12月4日以運競（三）字第1150303287A號令修正發布",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32735"
   },
@@ -1671,7 +1671,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "國立臺北科技大學附屬桃園農工高級中等學校辦理「邀請澳洲BRIANKERLE籃球學院教練來臺交流計畫(專任運動教練交流)」實施計畫",
-   "clicks": 7,
+   "clicks": 10,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32734"
   },
@@ -1683,7 +1683,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "各種運動賽會參賽選手重疊問題處理辦法",
-   "clicks": 6,
+   "clicks": 9,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32733"
   },
@@ -1695,7 +1695,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "運動部與日本台灣交流協會台北事務所共同舉辦「她們的棒球時代」活動",
-   "clicks": 5,
+   "clicks": 8,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32732"
   },
@@ -1707,7 +1707,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "116年教練暨裁判增能進修研習會－臺北場（第1梯次）",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32731"
   },
@@ -1719,7 +1719,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知：竹山高中辦理「數位學習」教師增能工作坊，敬邀本校師長踴躍報名參加，請查照。",
-   "clicks": 23,
+   "clicks": 26,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32730"
   },
@@ -1743,7 +1743,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立成功大學擬於116年1月26日至1月28日辦理「2027高中教師研習營(國立成功大學)」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32728"
   },
@@ -1755,7 +1755,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺灣藝術大學舉辦「文化脈絡下的藝術教育應用：社會情緒、創新課程與系統重構研討會」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32727"
   },
@@ -1767,7 +1767,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "農業部茶及飲料作物改良場辦理「115年食農教育專業人員在職訓練課程-茶香入境・五感尋味」",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32726"
   },
@@ -1779,7 +1779,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知國際教育交流聯盟第三區辦事處(本市內壢高中)辦理「日本長崎縣交流說明會」相關資訊",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32725"
   },
@@ -1803,7 +1803,7 @@
    "unit": "178",
    "unitName": "讀者服務組",
    "title": "轉知臺北市立大學辦理2026國際盃高中生小論文競賽資訊",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32723"
   },
@@ -1815,7 +1815,7 @@
    "unit": "201",
    "unitName": "註冊組",
    "title": "轉知修正「教育部國民及學前教育署推動高級中等學校辦理學習區完全免試入學經費補助要點」",
-   "clicks": 18,
+   "clicks": 21,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32722"
   },
@@ -1827,7 +1827,7 @@
    "unit": "201",
    "unitName": "註冊組",
    "title": "115 學年度第二學期「轉科、轉班群」申請公告",
-   "clicks": 316,
+   "clicks": 319,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32631"
   },
@@ -1839,7 +1839,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "社團法人中華民國扶濟慈善協會急難救助申請辦法",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32721"
   },
@@ -1851,7 +1851,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "「關鍵聲音與行動思辨｜青少年CRC公共倡導行動計畫」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32720"
   },
@@ -1863,7 +1863,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "新北市立北大高級中學辦理115學年度高優暨前導學校「AI遊戲化設計」線上研習",
-   "clicks": 5,
+   "clicks": 8,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32719"
   },
@@ -1875,7 +1875,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立高雄科技大學辦理「2027大南方觀光餐旅學術研討會-從搜尋到代理：AI 代理時代的觀光餐旅」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32718"
   },
@@ -1887,7 +1887,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺灣師範大學代管實驗合唱團辦理115年「天籟之音~媽媽教我的歌」音樂會專輯免費申請表",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32717"
   },
@@ -1899,7 +1899,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "教育部青年發展署116年「好政青年培力計畫」",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32716"
   },
@@ -1911,7 +1911,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "國立政治大學舉辦第九屆Eureka政大哲學營",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32715"
   },
@@ -1923,7 +1923,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "教育局辦理「116年度桃園市高中職學生寒假越南科技營隊實施計畫」一案，即日起至115年12月15日（星期二）止受理申請",
-   "clicks": 54,
+   "clicks": 57,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32714"
   },
@@ -1935,7 +1935,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立高雄大學西洋語文學系116學年度碩士班招生資訊一案",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32713"
   },
@@ -1959,7 +1959,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "國立成功大學115年12月19日（週六）辦理「領導與行動－高中生學習成果發表」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32711"
   },
@@ -1971,7 +1971,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "桃園市立大溪國民中學辦理「手做網印研習-紅包袋及年曆卡」研習",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32710"
   },
@@ -1983,7 +1983,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "桃園市立大溪國民中學辦理「反毒教育-果凍花研習」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32709"
   },
@@ -1995,7 +1995,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知中華創新發明學會「2027第三十屆俄羅斯阿基米德國際發明展」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32708"
   },
@@ -2007,7 +2007,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "115-1 第二次期中考補考事宜及補考、缺考名單公告",
-   "clicks": 320,
+   "clicks": 323,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32707"
   },
@@ -2019,7 +2019,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告桃園市政府特約商店-【遠傳電信_2026年12月耶誕首選優惠活動】福利資訊",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32706"
   },
@@ -2031,7 +2031,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告「高級中等以下學校及幼兒園教師證書」自115年12月1日起發放電子證書一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32705"
   },
@@ -2043,7 +2043,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "116年第4屆寒假青少年「法網“揮揮”、“書”而不漏」書法比賽",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32704"
   },
@@ -2055,7 +2055,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立新竹生活美學館辦理「文化體驗教育計畫(北區)115年成果發表會暨116年徵件說明會」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32703"
   },
@@ -2067,7 +2067,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立竹山高級中學辦理「SEL社會情緒學習」教師增能工作坊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32702"
   },
@@ -2079,7 +2079,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "中原大學師資培育中心舉辦「2026科技與教育趨勢研討會」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32701"
   },
@@ -2115,7 +2115,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "運動部辦理「適應運動國際專業培力」適應運動指導專業人才培育計畫",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32698"
   },
@@ -2127,7 +2127,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立高雄大學西洋語文學系116學年度碩士班招生資訊一案",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32697"
   },
@@ -2139,7 +2139,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知中原大學116學年度教育研究所碩士班及碩士在職專班招生資訊一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32696"
   },
@@ -2151,7 +2151,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "「116年度獎勵市立各級學校及幼兒園績優教師與行政人員國內外全時進修研究實施計畫」延長申請期程至115年12月11日",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32695"
   },
@@ -2163,7 +2163,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知國立中正大學辦理115年度中小學國際教育課程講師培力營回流課程，改為線上辦理",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32694"
   },
@@ -2175,7 +2175,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知國立政治大學辦理「115學年度全國人文社會永續行動創新應用競賽」期程表",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32693"
   },
@@ -2187,7 +2187,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知桃園市政府教育局函轉臺北市政府教育局辦理「2027 START! AI智慧小車全國競賽」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32692"
   },
@@ -2199,7 +2199,7 @@
    "unit": "201",
    "unitName": "註冊組",
    "title": "轉知修正「教育部國民及學前教育署補助高級中等學校充實建置學生學習歷程檔案要點」",
-   "clicks": 31,
+   "clicks": 34,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32691"
   },
@@ -2211,7 +2211,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "運動部「適應運動國際專業培力」適應運動指導專業人才培育計畫",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32690"
   },
@@ -2223,7 +2223,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "親子天下教育創新中心與台北富邦商業銀行合辦「青少年財務健康校園師生培力計畫」期中社群系列活動——「看懂時局，教出素養」",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32689"
   },
@@ -2235,7 +2235,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "「教育部國民及學前教育署116年度補助推動轉型正義教育課程及活動實施計畫」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32688"
   },
@@ -2247,7 +2247,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立東華大學與永續發展中心共同辦理「116年寒假高中職教師研習營」",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32687"
   },
@@ -2259,7 +2259,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "臺中市立臺中第二高級中等學校辦理115學年度第一學期高中優質化輔助方案「唸啥物歌—對本土行入國際」研習",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32686"
   },
@@ -2271,7 +2271,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立中正大學台灣文學與創意應用研究所116學年度碩士在職專班招生資訊一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32685"
   },
@@ -2283,7 +2283,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立中正大學台灣文學與創意應用研究所116學年度碩士班考試入學招生資訊一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32684"
   },
@@ -2295,7 +2295,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立彰化師範大學教育研究所116學年度碩士班招生考試簡章資訊一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32683"
   },
@@ -2307,7 +2307,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知中國文化大學預計辦理116年中等學校教師在職進修第二專長學分班綜合活動領域–桃園、台中、台南家政自費班資訊一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32682"
   },
@@ -2331,7 +2331,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立中央大學辦理116年「衛星遙測基礎應用實務教育推廣工作坊」",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32680"
   },
@@ -2343,7 +2343,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "思學優有限公司舉辦「當 AI 能寫出漂亮答案，我們還需要學生親自學會什麼？」2026 優歷教師線上交流講座",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32679"
   },
@@ -2355,7 +2355,7 @@
    "unit": "159",
    "unitName": "衛生組",
    "title": "115-1第十三週整潔比賽前三名",
-   "clicks": 14,
+   "clicks": 17,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32678"
   },
@@ -2367,7 +2367,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知教育部國民及學前教育署辦理「116年度高級中等學校原住民族學生科學人才培訓計畫」寒假培訓說明會",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32677"
   },
@@ -2379,7 +2379,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知國立臺灣師範大學辦理「2027年歐洲女子資訊奧林匹亞競賽選訓營」初選相關資訊",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32676"
   },
@@ -2391,7 +2391,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "國立聯合大學-116學年度原住民學士學位學程專班單獨招生訊息",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32675"
   },
@@ -2415,7 +2415,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立潮州高級中學辦理「AI賦能教與學：生成式AI融入備課、作業設計與評量實務」教師增能研習",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32672"
   },
@@ -2427,7 +2427,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺灣大學師培中心辦理115年跨領域學術交流研討會「偕伴成長：教師社群與專業學習」、「Rethinking Education in the Age of AI」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32671"
   },
@@ -2439,7 +2439,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立成功大學電機工程學系辦理「2027成大鳳凰科技教師營」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32670"
   },
@@ -2451,7 +2451,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立清華大學動力機械工程學系舉辦「115年度大學部專題研究發表會」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32669"
   },
@@ -2463,7 +2463,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "致理科技大學辦理「115學年度國高中教師研習」活動",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32668"
   },
@@ -2475,7 +2475,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "宜蘭縣政府辦理116年度青年百億海外圓夢基金計畫「M-2-11越飛南向：數位研發實戰」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32667"
   },
@@ -2487,7 +2487,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "新竹縣政府教育局辦理116年度青年百億海外圓夢基金計畫「M-2-7 跨域共創影響未來」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32666"
   },
@@ -2499,7 +2499,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "觀音高中辦理本局115學年度國際教育中心副總召學校「以概念為本的課程設計」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32665"
   },
@@ -2511,7 +2511,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國教署「115-116年海洋教育創新教學優質團隊選拔」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32664"
   },
@@ -2523,7 +2523,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "原住民族委員會辦理116年1月「原住民族教育師資修習原住民族文化及多元文化教育」實體研習",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32663"
   },
@@ -2535,7 +2535,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "臺北市立陽明高級中學辦理115學年度高中優質化計畫「SEL融入投資理財之課程設計」研習",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32662"
   },
@@ -2547,7 +2547,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立嘉義女子高級中學辦理「學術性向資賦優異特需課程教材教法—從基因序列到智慧醫療：生物資訊教學設計」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32661"
   },
@@ -2559,7 +2559,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺南大學辦理教育部青年發展署「青年百億海外圓夢基金計畫—東京流音逐夢啟航計畫」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32660"
   },
@@ -2571,7 +2571,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知「教育部國民及學前教育署115學年度補助高級中等學校校園雙語生活化學習計畫－子計畫四：提升職場英語文能力計畫」教師增能工作坊實施計畫",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32659"
   },
@@ -2583,7 +2583,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知國立臺北大學辦理同步遠距韓語課程--「46期週六韓語會話基礎一級班」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32658"
   },
@@ -2595,7 +2595,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告「115年公務人員傑出貢獻獎表揚大會」電子海報",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32656"
   },
@@ -2643,7 +2643,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "萬能學校財團法人萬能科技大學舉辦「航空修護學涯與職涯發展體驗營」冬令營研習活動",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32652"
   },
@@ -2655,7 +2655,7 @@
    "unit": "86",
    "unitName": "實習處",
    "title": "115學年度全國工科技藝競賽榮獲「1金手」、「1優勝」，電腦修護職類首度挺進前三名",
-   "clicks": 11,
+   "clicks": 14,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32650"
   },
@@ -2679,7 +2679,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知：「115年度中小學數位學習實施計畫─AI導入數位教學示範學校」辦理公開觀議課一案",
-   "clicks": 5,
+   "clicks": 8,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32648"
   },
@@ -2691,7 +2691,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知：國立臺灣科技大學辦理教育部「中小學教師教學創新行動計畫」AI前瞻教學創新計畫徵件作業",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32647"
   },
@@ -2703,7 +2703,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知大葉大學多媒體數位內容學士學位學程舉辦「2027葉總繪盃全國高中職電腦繪圖競賽之未來之星」競賽",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32646"
   },
@@ -2715,7 +2715,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知桃園市八德區仁德國民小學辦理115 年度貓咪盃 Scratch 程式設計競賽作品",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32645"
   },
@@ -2727,7 +2727,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知國立臺北教育大學辦理「2027 ICEET數位學習與教育科技國際研討會」及「2027全國創意與智慧科技競賽暨AI協作挑戰賽」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32644"
   },
@@ -2739,7 +2739,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "運動部115年度大專院校適應體育培力增能研習－肢體障礙者適應體育教學實務工作坊",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32643"
   },
@@ -2751,7 +2751,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告115年至118年全國公教員工旅遊平安卡優惠方案(由富邦產險公司承作)一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32642"
   },
@@ -2763,7 +2763,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "國立臺北大學辦理「【臺北】從基礎學日語(J1) 寒期密集班課程」招生簡章",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32641"
   },
@@ -2775,7 +2775,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知外交部領事事務局於115年11月17日至12月28日辦理「全民旅外安全任務挑戰」等系列旅外安全宣導活動",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32640"
   },
@@ -2787,7 +2787,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "國立臺北大學辦理「116學年度第1學期會計師資格學士學分班及記帳士國考輔導班」招生簡章",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32639"
   },
@@ -2799,7 +2799,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知淡江大學學校財團法人淡江大學推廣教育處辦理「中等學校教師第二專長學分班」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32638"
   },
@@ -2811,7 +2811,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知臺北市原住民族教育資源中心辦理115學年度「從南島語族到都會課堂：紐西蘭毛利語沉浸式教學與國際教育實踐」研習實施計畫",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32637"
   },
@@ -2823,7 +2823,7 @@
    "unit": "178",
    "unitName": "讀者服務組",
    "title": "第1151015梯次學生小論文寫作比賽獲獎榮譽榜",
-   "clicks": 145,
+   "clicks": 148,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32636"
   },
@@ -2835,7 +2835,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "115學年第4次學測模擬考考程表與測驗範圍",
-   "clicks": 558,
+   "clicks": 561,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32635"
   },
@@ -2847,7 +2847,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知國立中山大學外國語文教學中心「2027年語文能力研習班(2027/01 ~ 2027/06)」招生資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32634"
   },
@@ -2859,7 +2859,7 @@
    "unit": "202",
    "unitName": "實驗研究組",
    "title": "轉知「115年度第1學期高級中等以下學校桃國際教育交流聯盟第三區（桃園、金門、連江）－國際交流SOP演練、學校簡介製作及桃園參訪路線規劃研習」實施計畫",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32633"
   },
@@ -2871,7 +2871,7 @@
    "unit": "161",
    "unitName": "輔導室",
    "title": "線上講座：從心出發：壓力調適與AI的為與不為",
-   "clicks": 7,
+   "clicks": 10,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32632"
   },
@@ -2883,7 +2883,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺中教育大學辦理「115年度高級中等以下學校沉浸式族語課程觀摩與教學經驗分享工作坊」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32630"
   },
@@ -2895,7 +2895,7 @@
    "unit": "159",
    "unitName": "衛生組",
    "title": "桃園市高原國小辦理「115年度推動月經教育及性別平等教育心情小語競賽」，歡迎同學踴躍參加！",
-   "clicks": 17,
+   "clicks": 20,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32629"
   },
@@ -2907,7 +2907,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺灣師範大學辦理「多元評量嵌入教學與AI導入評量教師增能研習」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32628"
   },
@@ -2919,7 +2919,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "活動宣導",
-   "clicks": 7,
+   "clicks": 10,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32627"
   },
@@ -2931,7 +2931,7 @@
    "unit": "168",
    "unitName": "生輔組宣導",
    "title": "教育部「性別平等教育法法規及概念介紹」數位研習課程資訊",
-   "clicks": 10,
+   "clicks": 13,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32626"
   },
@@ -2943,7 +2943,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "法務部有關修復式正義教材紀錄片「回家」使用授權已終止一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32625"
   },
@@ -2955,7 +2955,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "職科三年級重補修論孟選讀的同學，請務必於11/28(六)早上9:00至悅知樓一樓一年級導師室報到上課",
-   "clicks": 63,
+   "clicks": 66,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32624"
   },
@@ -2967,7 +2967,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "116學年度離島地區及原住民高級中等學校應屆畢業生升學國(市)立師範及教育大學聯合保送甄試招生簡章",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32623"
   },
@@ -2991,7 +2991,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "國立政治大學辦理「2026政大產創啟航－高中職創新創業探索營」交通補助辦法",
-   "clicks": 18,
+   "clicks": 21,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32621"
   },
@@ -3015,7 +3015,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知：徐匯高中辦理115學年度十二年國民基本教育課程綱要普通型數位前導學校計畫「Vibe Coding: AI寫程式初體驗」一案，鼓勵本校師長報名參加，請查照。",
-   "clicks": 26,
+   "clicks": 29,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32619"
   },
@@ -3027,7 +3027,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "教育部檢送「116年教育部國民及學前教育署推動高級中等學校創新教學工作創新教學獎評選實施計畫」",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32617"
   },
@@ -3039,7 +3039,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "教育部國民及學前教育署辦理「115年度全國高級中等學校性別平等教育議題融入教學教案設計甄選活動頒獎暨課程研討觀摩發表會」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32616"
   },
@@ -3051,7 +3051,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立清華大學辦理115學年度「發現天生科學家推廣研習系列講座」活動",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32615"
   },
@@ -3063,7 +3063,7 @@
    "unit": "201",
    "unitName": "註冊組",
    "title": "轉知「桃連區高級中等學校免試入學作業要點」更正附件",
-   "clicks": 27,
+   "clicks": 30,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32614"
   },
@@ -3075,7 +3075,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立雲林科技大學應用外語系116學年度碩士班暨在職專班招生資訊一案",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32613"
   },
@@ -3087,7 +3087,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知教育部國民及學前教育署辦理116學年度自願服務偏遠地區學校教師介聘作業說明一案",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32612"
   },
@@ -3099,7 +3099,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立政治大學「圖書資訊學數位碩士在職專班」116學年度招生訊息一案",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32611"
   },
@@ -3111,7 +3111,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "活動宣導",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32610"
   },
@@ -3123,7 +3123,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告教育部函以，有關軍事學校具軍職身分教師轉任公立學校教師，其薪級應如何敘定案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32609"
   },
@@ -3135,7 +3135,7 @@
    "unit": "159",
    "unitName": "衛生組",
    "title": "2027總統教育獎遴選分組實施計畫",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32608"
   },
@@ -3183,7 +3183,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "萬能學校財團法人萬能科技大學辦理冬令營",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32604"
   },
@@ -3195,7 +3195,7 @@
    "unit": "178",
    "unitName": "讀者服務組",
    "title": "115學年度第二學期 普通科  高一、高二學生自主學習領域選填調查",
-   "clicks": 388,
+   "clicks": 391,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32603"
   },
@@ -3207,7 +3207,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "國立臺北藝術大學-116學年度學士班單獨招生資訊",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32602"
   },
@@ -3219,7 +3219,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "116學年四技二專甄選入學及聯合登記分發招生校系選採科目與招生簡章公告時程",
-   "clicks": 148,
+   "clicks": 151,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32601"
   },
@@ -3231,7 +3231,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國家兩廳院辦理「重心關係學：在平衡與失衡之間的身體發現」教師研習",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32600"
   },
@@ -3243,7 +3243,7 @@
    "unit": "142",
    "unitName": "試務組",
    "title": "116學年度四技二專特殊選才入學聯合招生作業事項",
-   "clicks": 39,
+   "clicks": 42,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32599"
   },
@@ -3255,7 +3255,7 @@
    "unit": "201",
    "unitName": "註冊組",
    "title": "115學年度第一學期第二次期中考成績輸入時間",
-   "clicks": 137,
+   "clicks": 140,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32598"
   },
@@ -3279,7 +3279,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告公務人員保障暨培訓委員會訂定「各機關危險物或有害物標示及管理要點」，並自115年11月11日生效一案",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32596"
   },
@@ -3291,7 +3291,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "115年全國中正盃武術國術賽",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32595"
   },
@@ -3303,7 +3303,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "轉知：教育部培訓之本土語言意識培力宣講人員及研發之教材一案",
-   "clicks": 10,
+   "clicks": 13,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32594"
   },
@@ -3315,7 +3315,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "「2027神腦原鄉踏查校園巡迴影展」及「2027神腦影像教案徵選」活動資訊",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32593"
   },
@@ -3327,7 +3327,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "國立臺灣師範大學115學年度第1學期「新進教師增能工作坊」",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32592"
   },
@@ -3339,7 +3339,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "臺灣地質公園學會辦理「第七屆臺灣地質公園學會讀景比賽」",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32591"
   },
@@ -3351,7 +3351,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "教育部青年發展署推動116年「青年百億海外圓夢基金計畫」",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32590"
   },
@@ -3363,7 +3363,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立彰化師範大學116學年度碩士班招生考試招生訊息一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32589"
   },
@@ -3375,7 +3375,7 @@
    "unit": "159",
    "unitName": "衛生組",
    "title": "115-1第十二週整潔比賽成績前三名",
-   "clicks": 17,
+   "clicks": 20,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32588"
   },
@@ -3387,7 +3387,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "公告人力發展學院於115年12月1日至4日舉辦「智慧學習體驗場域第1展次動態主題展」一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32587"
   },
@@ -3399,7 +3399,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": ":國立臺灣藝術教育館「116年好優Show學生藝團活動」徵選計畫書暨相關書表各1份",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32586"
   },
@@ -3411,7 +3411,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "臺南市仁德區虎山實驗小學與臺灣生態學校教育學會與財團法人彩晶文教基金會合辦「115學年度綠影創作獎 校園創作陪跑計畫」一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32585"
   },
@@ -3435,7 +3435,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "臺北市立松山高級商業家事職業學校116年度「芬蘭結構美學永續建築」案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32583"
   },
@@ -3447,7 +3447,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立政治大學學校行政碩士在職專班116學年度招生資訊一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32582"
   },
@@ -3459,7 +3459,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立臺灣藝術大學藝術管理與文化政策研究所「來，我們同藝政線！」碩博士招生說明會報名資訊一案",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32581"
   },
@@ -3471,7 +3471,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立清華大學「116學年度教育與學習科技學系碩士在職專班」（含金門班）招生訊息一案",
-   "clicks": 5,
+   "clicks": 8,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32580"
   },
@@ -3483,7 +3483,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知東莞台商子弟學校115學年度第2學期教師甄選簡章一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32579"
   },
@@ -3495,7 +3495,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立清華大學數理教育研究所116學年度日間碩士班及夜間碩士在職專班招生訊息一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32578"
   },
@@ -3507,7 +3507,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知國立彰化師範大學教育研究所116學年度碩士在職專班招生簡章資訊一案",
-   "clicks": 1,
+   "clicks": 4,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32577"
   },
@@ -3519,7 +3519,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "國立臺灣師範大學辦理「OFFER:00BA 企管體驗坊」活動",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32576"
   },
@@ -3531,7 +3531,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "桃園市政府地方稅務局函文:學生團體如有舉辦電影欣賞、演唱會及舞會等臨時性文康活動，免再辦理臨時公演登記及娛樂稅徵免手續，並請協助於辦理售票活動時合理調整票價，將免稅利益回饋消費者",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32575"
   },
@@ -3543,7 +3543,7 @@
    "unit": "177",
    "unitName": "活動組專區",
    "title": "國立臺灣藝術教育館「116年好優Show學生藝團活動」徵選計畫書暨相關書表各1份",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32574"
   },
@@ -3555,7 +3555,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "教育部訂於115年11月24日（星期二）上午10時辦理「中小學教師教學創新行動計畫推動說明會」",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32573"
   },
@@ -3567,7 +3567,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "104人力銀行「2026高中職公益教材徵稿競賽」活動資訊更新",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32572"
   },
@@ -3579,7 +3579,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "建國科技大學辦理兩場「教師 AI Skills 系列研習」",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32571"
   },
@@ -3591,7 +3591,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "大葉大學辦理「壹陸豐-怪食物語，今晚來點?」成果發表會",
-   "clicks": 5,
+   "clicks": 8,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32570"
   },
@@ -3603,7 +3603,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "運動部重申及宣導「兩岸運動交流相關注意事項」",
-   "clicks": 10,
+   "clicks": 13,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32569"
   },
@@ -3615,7 +3615,7 @@
    "unit": "143",
    "unitName": "教務處",
    "title": "115學年度第二學期高二普通科(體育班不用填寫)校訂必修暨充實課程志願調查單",
-   "clicks": 379,
+   "clicks": 382,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32568"
   },
@@ -3627,7 +3627,7 @@
    "unit": "185",
    "unitName": "人事室",
    "title": "轉知銓敘部函以，適用勞動基準法之軍事單位編制內軍聘人員全職專任年資，得依公務人員俸給法第17條第3項及其施行細則第16條第2款規定採計提敘俸級一案",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32567"
   },
@@ -3639,7 +3639,7 @@
    "unit": "201",
    "unitName": "註冊組",
    "title": "轉知財團法人邱創煥文教基金會115年(第十七屆)績優清寒孝親獎助學金",
-   "clicks": 24,
+   "clicks": 27,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32566"
   },
@@ -3651,7 +3651,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "115年12月份國內主辦之各級賽事",
-   "clicks": 6,
+   "clicks": 9,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32565"
   },
@@ -3663,7 +3663,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "115年全國總統盃毽球錦標賽暨2027年毽球代表隊資格選拔賽",
-   "clicks": 2,
+   "clicks": 5,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32564"
   },
@@ -3675,7 +3675,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "中華民國高級中等學校體育總會「急難救助金」申請辦法",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32563"
   },
@@ -3687,7 +3687,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "115年全國室外拔河菁英賽",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32562"
   },
@@ -3699,7 +3699,7 @@
    "unit": "170",
    "unitName": "體育組",
    "title": "函轉臺灣貝比魯斯聯盟辦理116年度U12、U16及U18級棒球隊加盟申請",
-   "clicks": 3,
+   "clicks": 6,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32561"
   },
@@ -3723,7 +3723,7 @@
    "unit": "204",
    "unitName": "教學組",
    "title": "全國代理暨代課教師產業工會115年11月~116年1月舉辦4場線上研習",
-   "clicks": 4,
+   "clicks": 7,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32559"
   },
@@ -3750,246 +3750,6 @@
    "clicks": 239,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/resource_view/open.php?file=2c07ed76f1c09f3d584f565ee32b9b78.pdf"
-  },
-  {
-   "id": 32556,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "143",
-   "unitName": "教務處",
-   "title": "115學年度第二學期高一多元選修課程志願調查單(普通科適用)(一年2班、一年13班及職業科不用填)",
-   "clicks": 234,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32556"
-  },
-  {
-   "id": 32555,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "178",
-   "unitName": "讀者服務組",
-   "title": "第1151008梯次學生閱讀心得寫作比賽獲獎榮譽榜",
-   "clicks": 225,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32555"
-  },
-  {
-   "id": 32554,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "151",
-   "unitName": "設備組",
-   "title": "轉知社團法人台灣物理學會「物理 × 數學探索之旅：高中生與大學教授的對談（北部場）」活動資訊",
-   "clicks": 3,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32554"
-  },
-  {
-   "id": 32553,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "151",
-   "unitName": "設備組",
-   "title": "轉知國立高雄大學科學教育中心辦理「2026高雄科學日暨NUKxUSR成果展」",
-   "clicks": 2,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32553"
-  },
-  {
-   "id": 32552,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "151",
-   "unitName": "設備組",
-   "title": "轉知東海大學應用物理學系與中華民國物理教育學會共同主辦「2026 第四屆全國科學量測競賽」",
-   "clicks": 3,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32552"
-  },
-  {
-   "id": 32551,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "177",
-   "unitName": "活動組專區",
-   "title": "桃園市童軍會辦理桃園市115年童軍高級暨專科急救進程考驗暨基本救命術(BLS)研習活動",
-   "clicks": 2,
-   "top": false,
-   "link": "https://www.tyc.edu.tw/home.jsp?id=6&parentpath=0,5"
-  },
-  {
-   "id": 32550,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "178",
-   "unitName": "讀者服務組",
-   "title": "轉知朝陽科技大學銀髮產業管理系主辦「2026全國高中職學校小論文競賽－智慧照顧與高齡創新生活」簡章。",
-   "clicks": 3,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32550"
-  },
-  {
-   "id": 32549,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "177",
-   "unitName": "活動組專區",
-   "title": "國立陽明交通大學於國立臺南家齊高級中等學校辦理之免費「IC Design FPGA電機一日營」活動",
-   "clicks": 4,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32549"
-  },
-  {
-   "id": 32548,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "177",
-   "unitName": "活動組專區",
-   "title": "逢甲大學辦理「Mission T&L! 陸海空秘密搜查隊」營隊",
-   "clicks": 2,
-   "top": false,
-   "link": "https://myfcu.tw/9vfxv5"
-  },
-  {
-   "id": 32547,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "152",
-   "unitName": "資訊媒體組",
-   "title": "轉知桃園市立中壢商業高級中等學校「AI代理人應用於技高英文教學及教育行政實務分享」線上研習資訊。",
-   "clicks": 2,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32547"
-  },
-  {
-   "id": 32546,
-   "date": "2026-11-19",
-   "attr": "22",
-   "attrName": "升學",
-   "unit": "142",
-   "unitName": "試務組",
-   "title": "116學年度科技校院繁星計畫聯合推薦甄選入學招生簡章",
-   "clicks": 107,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32546"
-  },
-  {
-   "id": 32545,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "152",
-   "unitName": "資訊媒體組",
-   "title": "轉知高屏區技術教學中心辦理「AI輔助設計與製造技術實作應用」工作坊(線上課程)資訊。",
-   "clicks": 3,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32545"
-  },
-  {
-   "id": 32544,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "204",
-   "unitName": "教學組",
-   "title": "國立臺南女子高級中學辦理115學年度教師增能培力講座「政治檔案徵集與轉型正義監控檔案判讀」",
-   "clicks": 2,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32544"
-  },
-  {
-   "id": 32543,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "204",
-   "unitName": "教學組",
-   "title": "青溪國小辦理本市115年度「社會情緒學習(SEL)專題講座」及「社會情緒學習(SEL)教師心理健康增能研習」",
-   "clicks": 3,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32543"
-  },
-  {
-   "id": 32542,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "164",
-   "unitName": "訓育組",
-   "title": "「第十二屆桃園市合作教育盃書法 比賽」",
-   "clicks": 3,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32542"
-  },
-  {
-   "id": 32541,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "177",
-   "unitName": "活動組專區",
-   "title": "客家委員會辦理「2027客家合唱比賽」及「現代阿卡貝拉表演賽」",
-   "clicks": 2,
-   "top": false,
-   "link": "https://www.bigsong.com.tw/Hakkachoir"
-  },
-  {
-   "id": 32540,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "177",
-   "unitName": "活動組專區",
-   "title": "國家表演藝術中心衛武營國家藝術文化中心2027年【衛武營藝企學】上半年節目申請訊息",
-   "clicks": 3,
-   "top": false,
-   "link": "https://npacwwy.tw/en00bz6ba"
-  },
-  {
-   "id": 32539,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "177",
-   "unitName": "活動組專區",
-   "title": "國家表演藝術中心衛武營國家藝術文化中心辦理「武營大圖鑑」PaGamO 線上遊戲任務",
-   "clicks": 3,
-   "top": false,
-   "link": "https://npacwwy.tw/t19Tyyey"
-  },
-  {
-   "id": 32538,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "151",
-   "unitName": "設備組",
-   "title": "115學年度第2學期教科書單",
-   "clicks": 88,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/rfile/39b36c9909e7f7d78c6e72adec123b53"
-  },
-  {
-   "id": 32537,
-   "date": "2026-11-19",
-   "attr": "3",
-   "attrName": "最新消息",
-   "unit": "151",
-   "unitName": "設備組",
-   "title": "轉知：教育部辦理「116年教育部資訊科技AI素養強化計畫」中心學校聯合甄選",
-   "clicks": 11,
-   "top": false,
-   "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32537"
   }
  ]
 }
