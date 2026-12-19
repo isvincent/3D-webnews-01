@@ -1,0 +1,8 @@
+# 產生的輸出與暫存
+*.csv
+_site/
+__pycache__/
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/

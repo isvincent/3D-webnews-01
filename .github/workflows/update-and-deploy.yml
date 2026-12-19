@@ -1,0 +1,63 @@
+# 每天臺灣時間清晨 6:10 自動抓楊梅高中消息公佈欄最近 30 天的消息，有變動就提交，然後部署到 GitHub Pages。
+name: 更新消息並部署
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "10 22 * * *"   # UTC 22:10 = 臺灣時間 06:10
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取最近 30 天消息
+        id: fetch
+        continue-on-error: true   # 學校網站暫時連不上時，沿用上一版資料照常部署
+        run: python tools/fetch_news.py --days 30 --site data/news.json --quiet
+
+      - name: 資料有變動就提交
+        if: steps.fetch.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if git diff --cached --quiet; then
+            echo "消息沒有變動"
+          else
+            git commit -m "更新消息資料 $(TZ=Asia/Taipei date +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: 準備網站檔案
+        run: |
+          mkdir _site
+          cp -r index.html manifest.webmanifest sw.js css js data icons _site/
+          touch _site/.nojekyll
+          sed -i "s/__BUILD__/${GITHUB_SHA::8}-$(date +%s)/" _site/sw.js
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>梅高消息 3D 校園｜楊梅高中最近 30 天最新消息</title>
+  <meta name="description" content="把楊梅高中消息公佈欄最近 30 天的消息做成可導覽的 3D 校園：各處室看板、30 天時間軸、儀表板、人物互動與自動導覽。">
+  <meta name="theme-color" content="#0f3d2e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="梅高3D消息">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+      "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/+esm",
+      "tone": "https://cdn.jsdelivr.net/npm/tone@15.0.4/+esm",
+      "rapier": "https://cdn.jsdelivr.net/npm/@dimforge/rapier3d-compat@0.14.0/+esm"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-label="楊梅高中 3D 校園場景"></canvas>
+
+  <!-- 載入畫面 -->
+  <section id="loader" role="dialog" aria-modal="true" aria-labelledby="loader-title">
+    <div class="loader-card">
+      <img src="icons/icon.svg" alt="" width="72" height="72">
+      <h1 id="loader-title">梅高消息 3D 校園</h1>
+      <p class="loader-sub">楊梅高中消息公佈欄・最近 30 天</p>
+      <div class="bar" aria-hidden="true"><i id="load-bar"></i></div>
+      <p id="load-msg" aria-live="polite">正在搭建校園…</p>
+      <div class="loader-actions" hidden id="loader-actions">
+        <button id="btn-enter" class="primary">🔊 開始參觀（含音效）</button>
+        <button id="btn-enter-mute">靜音進入</button>
+      </div>
+      <p class="hint">桌面：拖曳旋轉・滾輪縮放・右鍵平移　｜　手機：單指旋轉・雙指縮放</p>
+    </div>
+  </section>
+
+  <!-- 頂列 -->
+  <header id="topbar">
+    <div class="brand">
+      <img src="icons/icon.svg" alt="" width="34" height="34">
+      <div>
+        <h1>梅高消息 3D 校園</h1>
+        <p id="range-text">最近 30 天</p>
+      </div>
+    </div>
+    <div class="top-tools">
+      <div id="clock" class="clock" aria-label="現在時間">--:--:--</div>
+      <button id="btn-dash" class="icon only-mobile" aria-label="儀表板" title="儀表板">📊</button>
+      <button id="btn-sound" class="icon" aria-label="音效開關" title="音效開關">🔇</button>
+      <button id="btn-night" class="icon" aria-label="切換日夜" title="切換日夜">🌙</button>
+      <button id="btn-full" class="icon hide-mobile" aria-label="全螢幕" title="全螢幕">⛶</button>
+      <button id="btn-install" class="icon" aria-label="安裝 App" title="安裝 App" hidden>⬇️</button>
+      <button id="btn-help" class="icon" aria-label="操作說明" title="操作說明">？</button>
+    </div>
+  </header>
+
+  <!-- 左側儀表板 -->
+  <aside id="dash" aria-label="消息儀表板">
+    <div class="dash-head">
+      <h2>消息儀表板</h2>
+      <button id="dash-close" class="icon only-mobile" aria-label="關閉儀表板">✕</button>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b id="k-total">0</b><span>總則數</span></div>
+      <div class="kpi"><b id="k-today">0</b><span>最新一天</span></div>
+      <div class="kpi"><b id="k-clicks">0</b><span>總點閱</span></div>
+      <div class="kpi"><b id="k-units">0</b><span>發布單位</span></div>
+    </div>
+    <label class="search">
+      <span class="sr">搜尋消息標題</span>
+      <input id="search" type="search" placeholder="🔍 搜尋標題，例如：獎學金、營隊" autocomplete="off">
+    </label>
+    <ul id="search-results" class="list" hidden></ul>
+    <section class="card">
+      <h3>類別分布</h3>
+      <div class="donut-wrap"><canvas id="c-donut" width="240" height="240"></canvas><ul id="donut-legend"></ul></div>
+    </section>
+    <section class="card">
+      <h3>每日則數 <small>點長條可飛到時間軸</small></h3>
+      <canvas id="c-daily" width="560" height="170"></canvas>
+    </section>
+    <section class="card">
+      <h3>發布單位排行 <small>點選可前往看板</small></h3>
+      <ul id="unit-bars" class="bars"></ul>
+    </section>
+    <section class="card">
+      <h3>點閱最高</h3>
+      <ol id="top-clicks" class="list"></ol>
+    </section>
+    <p class="source">資料來源：<a href="https://www.ymhs.tyc.edu.tw/" target="_blank" rel="noopener">楊梅高中消息公佈欄</a><br><span id="gen-text"></span><br>本站為教學示範，非學校官方網站。</p>
+  </aside>
+
+  <!-- 右側詳細面板 -->
+  <aside id="detail" aria-live="polite" aria-label="消息內容" hidden>
+    <button id="detail-close" class="icon" aria-label="關閉">✕</button>
+    <div id="detail-body"></div>
+  </aside>
+
+  <!-- 小地圖 -->
+  <div id="minimap-wrap" title="小地圖：點選可飛過去">
+    <canvas id="minimap" width="220" height="220" aria-label="校園小地圖"></canvas>
+  </div>
+
+  <!-- 導覽解說卡 -->
+  <div id="caption" hidden>
+    <div class="cap-step" id="cap-step"></div>
+    <h2 id="cap-title"></h2>
+    <p id="cap-text"></p>
+  </div>
+
+  <!-- 導覽列 -->
+  <nav id="tourbar" aria-label="導覽控制">
+    <button id="btn-prev" aria-label="上一站" title="上一站 (←)">◀</button>
+    <button id="btn-auto" class="primary" aria-label="自動導覽" title="自動導覽 (空白鍵)">▶ 自動導覽</button>
+    <button id="btn-next" aria-label="下一站" title="下一站 (→)">▶</button>
+    <button id="btn-home" aria-label="回到全景" title="回到全景 (H)">⌂ 全景</button>
+    <select id="station-select" aria-label="選擇導覽站"></select>
+    <div id="tour-dots" aria-hidden="true"></div>
+  </nav>
+
+  <!-- 跑馬燈 -->
+  <div id="ticker" aria-label="最新消息跑馬燈"><div id="ticker-track"></div></div>
+
+  <div id="tooltip" role="tooltip" hidden></div>
+  <div id="toast" role="status" hidden></div>
+
+  <!-- 說明 -->
+  <dialog id="help">
+    <h2>操作說明</h2>
+    <ul>
+      <li><b>旋轉</b>：滑鼠左鍵拖曳／手機單指拖曳</li>
+      <li><b>縮放</b>：滾輪／手機雙指開合</li>
+      <li><b>平移</b>：滑鼠右鍵拖曳／雙指拖動</li>
+      <li><b>互動</b>：點選看板、時間軸方塊、人物、鐘塔、噴水池、校車、無人機、籃球場、校門</li>
+      <li><b>導覽</b>：▶ 自動導覽；◀ ▶ 手動切站；⌂ 回到全景</li>
+      <li><b>鍵盤</b>：← → 切站、空白鍵 自動導覽、H 全景、N 日夜、M 音效</li>
+    </ul>
+    <p>看板與時間軸的每一則消息都對應學校消息公佈欄的原文，點「開啟原文」可前往。</p>
+    <form method="dialog"><button class="primary">知道了</button></form>
+  </dialog>
+
+  <noscript><p class="noscript">本網站需要啟用 JavaScript 與 WebGL。</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
