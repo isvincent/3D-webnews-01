@@ -92,7 +92,7 @@ python tools/fetch_news.py --site data/news.json --quiet
 
 ## 上傳到 GitHub 並發布
 
-1. 在 GitHub 建立新的 repository（例如 `ymhs-news-3d`），把本資料夾所有檔案（含 `.github`、`.nojekyll`）上傳到 `main` 分支。
+1. 在 GitHub 建立新的 repository（例如 `3D-webnews-01`），把本資料夾所有檔案（含 `.github`、`.nojekyll`）上傳到 `main` 分支。
 2. 進入 repository 的 **Settings → Pages**，把 **Source** 設為 **GitHub Actions**。
 3. 到 **Actions** 分頁執行「更新消息並部署」（或推送任何 commit），完成後網址是 `https://<帳號>.github.io/<repository>/`。
 
