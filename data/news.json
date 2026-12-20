@@ -1,7 +1,7 @@
 {
  "source": "https://www.ymhs.tyc.edu.tw/",
  "board": "消息公佈欄",
- "generated": "2026-12-20T00:24:30+08:00",
+ "generated": "2026-12-20T08:53:04+08:00",
  "days": 30,
  "from": "2026-11-20",
  "to": "2026-12-20",
@@ -219,7 +219,7 @@
    "unit": "151",
    "unitName": "設備組",
    "title": "有關本市115年「中小數位學習實施計畫」數位內容與教學軟體－HiTeach智慧教學系統授權配發及開通一案",
-   "clicks": 124,
+   "clicks": 140,
    "top": false,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32864"
   },
@@ -327,7 +327,7 @@
    "unit": "210",
    "unitName": "學生專車專區",
    "title": "※115學年度第2學期預估專車路線票價公告※",
-   "clicks": 395,
+   "clicks": 400,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32848"
   },
@@ -339,7 +339,7 @@
    "unit": "143",
    "unitName": "教務處",
    "title": "115學年度第二學期高三多元選修課程編班一覽表",
-   "clicks": 331,
+   "clicks": 333,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/resource_view/open.php?file=dd7b763540b3e51b6c53e72cde7ec67d.pdf"
   },
@@ -447,7 +447,7 @@
    "unit": "164",
    "unitName": "訓育組",
    "title": "116年桃園之光表揚大會(報名截止日12/21 、繳件截止日延至12/24)",
-   "clicks": 100,
+   "clicks": 101,
    "top": true,
    "link": "https://www.ymhs.tyc.edu.tw/ischool/public/news_view/show.php?nid=32841"
   },
@@ -483,7 +483,7 @@
    "unit": "159",
    "unitName": "衛生組",
    "title": "「梅高日常」校園生活資訊整合平台正式上線，歡迎全校師生多加利用",
-   "clicks": 84,
+   "clicks": 85,
    "top": true,
    "link": "https://meigao-life.f561213.workers.dev/?source=pwa"
   },
